@@ -1,43 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mosin Abaz | Tech Enthusiast</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
   <style>
+    :root {
+      --bg-color: #0d1117;
+      --container-bg: #161b22;
+      --text-color: #c9d1d9;
+      --accent-color: #58a6ff;
+    }
+
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: 'Inter', sans-serif;
     }
 
     body {
-      background: #0d1117;
-      color: #c9d1d9;
+      background: var(--bg-color);
+      color: var(--text-color);
       display: flex;
       justify-content: center;
       align-items: center;
       min-height: 100vh;
+      padding: 20px;
     }
 
     .container {
-      max-width: 700px;
-      padding: 40px;
-      border-radius: 12px;
-      background: #161b22;
-      box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+      max-width: 800px;
+      padding: 50px;
+      border-radius: 15px;
+      background: var(--container-bg);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     h1 {
-      color: #58a6ff;
-      font-size: 2.5rem;
+      color: var(--accent-color);
+      font-size: 3rem;
       margin-bottom: 10px;
     }
 
     h2 {
-      font-size: 1.2rem;
-      font-weight: normal;
+      font-size: 1.5rem;
+      font-weight: 400;
       margin-bottom: 20px;
       color: #8b949e;
     }
@@ -54,17 +75,25 @@
     .tag {
       display: inline-block;
       background: #21262d;
-      color: #58a6ff;
-      padding: 6px 12px;
+      color: var(--accent-color);
+      padding: 6px 15px;
       margin: 5px 5px 0 0;
-      border-radius: 20px;
-      font-size: 0.85rem;
+      border-radius: 25px;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .tag:hover {
+      background: var(--accent-color);
+      color: var(--container-bg);
+      cursor: pointer;
     }
 
     a {
-      color: #58a6ff;
+      color: var(--accent-color);
       text-decoration: none;
-      font-weight: bold;
+      font-weight: 600;
+      transition: 0.3s;
     }
 
     a:hover {
@@ -77,12 +106,19 @@
       color: #8b949e;
       text-align: center;
     }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container { padding: 30px; }
+      h1 { font-size: 2.2rem; }
+      h2 { font-size: 1.2rem; }
+    }
   </style>
 </head>
 <body>
   <div class="container">
     <h1>Mosin Abaz</h1>
-    <h2>App Development • JavaScript • React Native</h2>
+    <h2><i class="fas fa-laptop-code"></i> App Development • JavaScript • React Native</h2>
 
     <p>
       I am a tech enthusiast exploring the world of software and mobile app development.
@@ -96,16 +132,15 @@
     </p>
 
     <div class="tags">
-      <span class="tag">JavaScript</span>
-      <span class="tag">React Native</span>
-      <span class="tag">Mobile Apps</span>
-      <span class="tag">GitHub</span>
-      <span class="tag">Learning</span>
+      <span class="tag"><i class="fab fa-js"></i> JavaScript</span>
+      <span class="tag"><i class="fab fa-react"></i> React Native</span>
+      <span class="tag"><i class="fas fa-mobile-alt"></i> Mobile Apps</span>
+      <span class="tag"><i class="fab fa-github"></i> GitHub</span>
+      <span class="tag"><i class="fas fa-brain"></i> Learning</span>
     </div>
 
     <p>
-      👉 Visit my GitHub profile:
-      <a href="https://github.com/MosinAbaz" target="_blank">github.com/MosinAbaz</a>
+      👉 Visit my GitHub profile: <a href="https://github.com/MosinAbaz" target="_blank">github.com/MosinAbaz</a>
     </p>
 
     <footer>
